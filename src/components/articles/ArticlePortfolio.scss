@@ -93,3 +93,112 @@ div.article-portfolio-item-body {
 div.article-portfolio-item-footer {
     margin-top: 10px;
 }
+
+/** ---------------- SEARCH BAR ---------------- */
+div.portfolio-search-wrapper {
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+div.portfolio-search-input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background-color: var(--theme-boards-background);
+    border: 1.5px solid var(--theme-borders);
+    border-radius: $standard-border-radius;
+    transition: border-color 0.2s;
+    width: 100%;
+
+    &:focus-within {
+        border-color: var(--theme-primary);
+    }
+
+    i.portfolio-search-icon {
+        position: absolute;
+        left: 14px;
+        color: var(--theme-texts-light-2);
+        font-size: 0.85rem;
+        pointer-events: none;
+    }
+
+    input.portfolio-search-input {
+        flex: 1;
+        background: transparent;
+        border: none;
+        outline: none;
+        color: var(--theme-texts-light-1);
+        padding: 10px 40px 10px 40px;
+        font-size: 0.88rem;
+        width: 100%;
+
+        &::placeholder {
+            color: var(--theme-texts-light-2);
+            opacity: 0.75;
+        }
+
+        &::-webkit-search-cancel-button {
+            display: none;
+        }
+    }
+
+    button.portfolio-search-clear {
+        position: absolute;
+        right: 10px;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        color: var(--theme-texts-light-2);
+        padding: 4px 6px;
+        border-radius: 4px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: color 0.2s, background-color 0.2s;
+        font-size: 0.85rem;
+
+        &:hover {
+            color: var(--theme-primary);
+            background-color: var(--theme-sidebar-background);
+        }
+    }
+}
+
+/** ---------------- EMPTY STATE ---------------- */
+div.portfolio-empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    text-align: center;
+    gap: 12px;
+
+    i.portfolio-empty-icon {
+        font-size: 2rem;
+        color: var(--theme-texts-light-2);
+        opacity: 0.5;
+    }
+
+    p.portfolio-empty-text {
+        color: var(--theme-texts-light-1);
+        margin: 0;
+        font-size: 0.95rem;
+    }
+
+    button.portfolio-empty-reset {
+        background-color: transparent;
+        border: 1.5px solid var(--theme-primary);
+        color: var(--theme-primary);
+        padding: 6px 18px;
+        border-radius: $standard-border-radius;
+        font-size: 0.85rem;
+        cursor: pointer;
+        transition: background-color 0.2s, color 0.2s;
+
+        &:hover {
+            background-color: var(--theme-primary);
+            color: #fff;
+        }
+    }
+}

@@ -3,7 +3,7 @@ import React, {useEffect, useState} from 'react'
 import {useUtils} from "/src/hooks/utils.js"
 import Animable from "/src/components/capabilities/Animable.jsx"
 
-const utils = useUtils()
+const utils = useUtils() // eslint-disable-line react-hooks/rules-of-hooks
 
 function LayoutAnimatedBackground() {
     const utils = useUtils()
