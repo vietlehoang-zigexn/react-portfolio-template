@@ -86,6 +86,6 @@ function Scrollable({ children, id, pluginEnabled, shouldResetScroll, setShouldR
     )
 }
 
-Scrollbar.use(OverscrollPlugin)
+Scrollbar.use(OverscrollPlugin) // eslint-disable-line react-hooks/rules-of-hooks
 
 export default Scrollable
